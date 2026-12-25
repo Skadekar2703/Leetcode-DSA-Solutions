@@ -252,4 +252,8 @@ Solutions for Leetcode Questions
 |  |
 | ------- |
 | [2507-smallest-value-after-replacing-with-sum-of-prime-factors](https://github.com/Skadekar2703/Leetcode-DSA-Solutions/tree/master/2507-smallest-value-after-replacing-with-sum-of-prime-factors) |
+## Linked List
+|  |
+| ------- |
+| [0237-delete-node-in-a-linked-list](https://github.com/Skadekar2703/Leetcode-DSA-Solutions/tree/master/0237-delete-node-in-a-linked-list) |
 <!---LeetCode Topics End-->
