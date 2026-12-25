@@ -105,6 +105,7 @@ Solutions for Leetcode Questions
 | [0287-find-the-duplicate-number](https://github.com/Skadekar2703/Leetcode-DSA-Solutions/tree/master/0287-find-the-duplicate-number) |
 | [0633-sum-of-square-numbers](https://github.com/Skadekar2703/Leetcode-DSA-Solutions/tree/master/0633-sum-of-square-numbers) |
 | [0658-find-k-closest-elements](https://github.com/Skadekar2703/Leetcode-DSA-Solutions/tree/master/0658-find-k-closest-elements) |
+| [0876-middle-of-the-linked-list](https://github.com/Skadekar2703/Leetcode-DSA-Solutions/tree/master/0876-middle-of-the-linked-list) |
 ## Sliding Window
 |  |
 | ------- |
@@ -256,4 +257,5 @@ Solutions for Leetcode Questions
 |  |
 | ------- |
 | [0237-delete-node-in-a-linked-list](https://github.com/Skadekar2703/Leetcode-DSA-Solutions/tree/master/0237-delete-node-in-a-linked-list) |
+| [0876-middle-of-the-linked-list](https://github.com/Skadekar2703/Leetcode-DSA-Solutions/tree/master/0876-middle-of-the-linked-list) |
 <!---LeetCode Topics End-->
