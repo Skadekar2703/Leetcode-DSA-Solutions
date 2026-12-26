@@ -53,6 +53,7 @@ Solutions for Leetcode Questions
 | ------- |
 | [0001-two-sum](https://github.com/Skadekar2703/Leetcode-DSA-Solutions/tree/master/0001-two-sum) |
 | [0041-first-missing-positive](https://github.com/Skadekar2703/Leetcode-DSA-Solutions/tree/master/0041-first-missing-positive) |
+| [0160-intersection-of-two-linked-lists](https://github.com/Skadekar2703/Leetcode-DSA-Solutions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0205-isomorphic-strings](https://github.com/Skadekar2703/Leetcode-DSA-Solutions/tree/master/0205-isomorphic-strings) |
 | [0268-missing-number](https://github.com/Skadekar2703/Leetcode-DSA-Solutions/tree/master/0268-missing-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/Skadekar2703/Leetcode-DSA-Solutions/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -103,6 +104,7 @@ Solutions for Leetcode Questions
 | [0011-container-with-most-water](https://github.com/Skadekar2703/Leetcode-DSA-Solutions/tree/master/0011-container-with-most-water) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Skadekar2703/Leetcode-DSA-Solutions/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0031-next-permutation](https://github.com/Skadekar2703/Leetcode-DSA-Solutions/tree/master/0031-next-permutation) |
+| [0160-intersection-of-two-linked-lists](https://github.com/Skadekar2703/Leetcode-DSA-Solutions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0287-find-the-duplicate-number](https://github.com/Skadekar2703/Leetcode-DSA-Solutions/tree/master/0287-find-the-duplicate-number) |
 | [0633-sum-of-square-numbers](https://github.com/Skadekar2703/Leetcode-DSA-Solutions/tree/master/0633-sum-of-square-numbers) |
 | [0658-find-k-closest-elements](https://github.com/Skadekar2703/Leetcode-DSA-Solutions/tree/master/0658-find-k-closest-elements) |
@@ -258,6 +260,7 @@ Solutions for Leetcode Questions
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Skadekar2703/Leetcode-DSA-Solutions/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0160-intersection-of-two-linked-lists](https://github.com/Skadekar2703/Leetcode-DSA-Solutions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0237-delete-node-in-a-linked-list](https://github.com/Skadekar2703/Leetcode-DSA-Solutions/tree/master/0237-delete-node-in-a-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/Skadekar2703/Leetcode-DSA-Solutions/tree/master/0876-middle-of-the-linked-list) |
 <!---LeetCode Topics End-->
