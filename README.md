@@ -266,6 +266,7 @@ Solutions for Leetcode Questions
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Skadekar2703/Leetcode-DSA-Solutions/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0083-remove-duplicates-from-sorted-list](https://github.com/Skadekar2703/Leetcode-DSA-Solutions/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0141-linked-list-cycle](https://github.com/Skadekar2703/Leetcode-DSA-Solutions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Skadekar2703/Leetcode-DSA-Solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Skadekar2703/Leetcode-DSA-Solutions/tree/master/0160-intersection-of-two-linked-lists) |
