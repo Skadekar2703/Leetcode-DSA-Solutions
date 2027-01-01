@@ -44,6 +44,7 @@ Solutions for Leetcode Questions
 | [1608-special-array-with-x-elements-greater-than-or-equal-x](https://github.com/Skadekar2703/Leetcode-DSA-Solutions/tree/master/1608-special-array-with-x-elements-greater-than-or-equal-x) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Skadekar2703/Leetcode-DSA-Solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2187-minimum-time-to-complete-trips](https://github.com/Skadekar2703/Leetcode-DSA-Solutions/tree/master/2187-minimum-time-to-complete-trips) |
+| [2326-spiral-matrix-iv](https://github.com/Skadekar2703/Leetcode-DSA-Solutions/tree/master/2326-spiral-matrix-iv) |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/Skadekar2703/Leetcode-DSA-Solutions/tree/master/2389-longest-subsequence-with-limited-sum) |
 | [2419-longest-subarray-with-maximum-bitwise-and](https://github.com/Skadekar2703/Leetcode-DSA-Solutions/tree/master/2419-longest-subarray-with-maximum-bitwise-and) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/Skadekar2703/Leetcode-DSA-Solutions/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
@@ -204,11 +205,13 @@ Solutions for Leetcode Questions
 | ------- |
 | [0048-rotate-image](https://github.com/Skadekar2703/Leetcode-DSA-Solutions/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/Skadekar2703/Leetcode-DSA-Solutions/tree/master/0054-spiral-matrix) |
+| [2326-spiral-matrix-iv](https://github.com/Skadekar2703/Leetcode-DSA-Solutions/tree/master/2326-spiral-matrix-iv) |
 | [2614-prime-in-diagonal](https://github.com/Skadekar2703/Leetcode-DSA-Solutions/tree/master/2614-prime-in-diagonal) |
 ## Simulation
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/Skadekar2703/Leetcode-DSA-Solutions/tree/master/0054-spiral-matrix) |
+| [2326-spiral-matrix-iv](https://github.com/Skadekar2703/Leetcode-DSA-Solutions/tree/master/2326-spiral-matrix-iv) |
 | [2507-smallest-value-after-replacing-with-sum-of-prime-factors](https://github.com/Skadekar2703/Leetcode-DSA-Solutions/tree/master/2507-smallest-value-after-replacing-with-sum-of-prime-factors) |
 ## Prefix Sum
 |  |
@@ -274,4 +277,5 @@ Solutions for Leetcode Questions
 | [0160-intersection-of-two-linked-lists](https://github.com/Skadekar2703/Leetcode-DSA-Solutions/tree/master/0160-intersection-of-two-linked-lists) |
 | [0237-delete-node-in-a-linked-list](https://github.com/Skadekar2703/Leetcode-DSA-Solutions/tree/master/0237-delete-node-in-a-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/Skadekar2703/Leetcode-DSA-Solutions/tree/master/0876-middle-of-the-linked-list) |
+| [2326-spiral-matrix-iv](https://github.com/Skadekar2703/Leetcode-DSA-Solutions/tree/master/2326-spiral-matrix-iv) |
 <!---LeetCode Topics End-->
