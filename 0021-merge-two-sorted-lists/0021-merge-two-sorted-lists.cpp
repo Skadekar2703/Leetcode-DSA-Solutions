@@ -15,30 +15,25 @@ public:
         ListNode* tempb = b;
         ListNode* c = new ListNode(-1);
         ListNode* tempc = c;
+
         while(tempa!=NULL && tempb!=NULL){
             if(tempa->val <= tempb->val){
-                ListNode* t = new ListNode(tempa->val);
-                tempc->next = t;
-                tempc = tempc->next;
+                tempc->next = tempa;
                 tempa = tempa->next;
-            }
-
-            else{
-                ListNode* t = new ListNode(tempb->val);
-                tempc->next = t;
                 tempc = tempc->next;
-                tempb = tempb->next;
             }
-
+            else{
+                tempc->next = tempb;
+                tempb = tempb->next;
+                tempc = tempc->next;
+            }
         }
-
-        if(tempa != NULL){
+        if(tempa!=NULL){
             tempc->next = tempa;
         }
-        if(tempb != NULL){
+        if(tempb!=NULL){
             tempc->next = tempb;
         }
-        
         c = c->next;
         return c;
     }
