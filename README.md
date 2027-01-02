@@ -136,6 +136,7 @@ Solutions for Leetcode Questions
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/Skadekar2703/Leetcode-DSA-Solutions/tree/master/0023-merge-k-sorted-lists) |
 | [0658-find-k-closest-elements](https://github.com/Skadekar2703/Leetcode-DSA-Solutions/tree/master/0658-find-k-closest-elements) |
 ## Greedy
 |  |
@@ -240,6 +241,7 @@ Solutions for Leetcode Questions
 ## Divide and Conquer
 |  |
 | ------- |
+| [0023-merge-k-sorted-lists](https://github.com/Skadekar2703/Leetcode-DSA-Solutions/tree/master/0023-merge-k-sorted-lists) |
 | [0190-reverse-bits](https://github.com/Skadekar2703/Leetcode-DSA-Solutions/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/Skadekar2703/Leetcode-DSA-Solutions/tree/master/0191-number-of-1-bits) |
 ## Brainteaser
@@ -272,6 +274,7 @@ Solutions for Leetcode Questions
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Skadekar2703/Leetcode-DSA-Solutions/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0021-merge-two-sorted-lists](https://github.com/Skadekar2703/Leetcode-DSA-Solutions/tree/master/0021-merge-two-sorted-lists) |
+| [0023-merge-k-sorted-lists](https://github.com/Skadekar2703/Leetcode-DSA-Solutions/tree/master/0023-merge-k-sorted-lists) |
 | [0061-rotate-list](https://github.com/Skadekar2703/Leetcode-DSA-Solutions/tree/master/0061-rotate-list) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Skadekar2703/Leetcode-DSA-Solutions/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0141-linked-list-cycle](https://github.com/Skadekar2703/Leetcode-DSA-Solutions/tree/master/0141-linked-list-cycle) |
@@ -280,4 +283,12 @@ Solutions for Leetcode Questions
 | [0237-delete-node-in-a-linked-list](https://github.com/Skadekar2703/Leetcode-DSA-Solutions/tree/master/0237-delete-node-in-a-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/Skadekar2703/Leetcode-DSA-Solutions/tree/master/0876-middle-of-the-linked-list) |
 | [2326-spiral-matrix-iv](https://github.com/Skadekar2703/Leetcode-DSA-Solutions/tree/master/2326-spiral-matrix-iv) |
+## Merge Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/Skadekar2703/Leetcode-DSA-Solutions/tree/master/0023-merge-k-sorted-lists) |
+## Tournament Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/Skadekar2703/Leetcode-DSA-Solutions/tree/master/0023-merge-k-sorted-lists) |
 <!---LeetCode Topics End-->
